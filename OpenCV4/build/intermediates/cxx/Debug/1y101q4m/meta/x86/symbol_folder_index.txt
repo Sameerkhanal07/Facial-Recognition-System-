@@ -1,0 +1,1 @@
+D:\AndroidStudioProjects\FaceDetProject\OpenCV4\build\intermediates\cxx\Debug\1y101q4m\obj\x86
